@@ -1,0 +1,15 @@
+# 依赖
+node_modules/
+
+# 下载的小说文件（不上传小说内容）
+*.txt
+
+# 运行缓存
+.novel-cache/
+
+# 调试/临时文件
+*.log
+*.html
+failed.json
+*_contents.json
+*_chapters.json
