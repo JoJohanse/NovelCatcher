@@ -169,4 +169,4 @@ NovelCatcher/
 
 ## 📜 许可证
 
-MIT License
+MITNC-1.0（MIT + NO CLAUDE）— 见 [LICENSE](LICENSE)。
