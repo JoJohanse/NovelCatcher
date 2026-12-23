@@ -17,7 +17,7 @@
     "web-novel"
   ],
   "author": "",
-  "license": "MIT",
+  "license": "SEE LICENSE IN LICENSE",
   "type": "commonjs",
   "dependencies": {
     "iconv-lite": "^0.7.3",
